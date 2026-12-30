@@ -1,2 +1,3 @@
-# purposeb
-Purpose B website
+# Purpose B website
+
+Static site for purposeb.com.
